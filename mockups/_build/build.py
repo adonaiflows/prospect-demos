@@ -52,7 +52,7 @@ def page(s):
         return (f'<article class="card">{ph}<div class="card-body">{tag}<h3>{e(c["title"])}</h3>'
                 f'<p>{e(c["text"])}</p></div></article>')
 
-    cards = "".join(card(c) for c in s["offers"]["items"])
+    cards = "".join(card(c).replace('<div class="card-body">', f'<div class="card-body"><span class="num">{i+1:02d}</span>', 1) for i, c in enumerate(s["offers"]["items"]))
 
     pricing = ""
     if s.get("pricing"):
@@ -117,27 +117,29 @@ def page(s):
   </div>
 </header>
 <main>
-<section class="hero">
-  <div class="wrap hero-grid">
+<section class="hero"><div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap hero-grid{' hero-wide' if h_main['w'] > h_main['h'] * 1.2 else ''}">
     <div class="hero-copy">
       <p class="eyebrow">{e(hero["eyebrow"])}</p>
-      <h1>{hero["h1"]}</h1>
+      <h1{' class="h1-long"' if len(hero["h1"]) > 40 else ''}>{hero["h1"]}</h1>
       <p class="lead">{e(hero["sub"])}</p>
       <div class="cta-row">{a(e(cta), "btn btn-primary")}{secondary}</div>
-      <ul class="meta">
-        <li><span class="stars" aria-hidden="true">{stars(s["rating"]["score"])}</span> <strong>{e(s["rating"]["score"])}</strong> on Google · {e(s["rating"]["count"])} reviews</li>
-        <li>{e(hero["meta"])}</li>
-      </ul>
+      <p class="meta"><span class="dot" aria-hidden="true"></span>{e(hero["meta"])}</p>
     </div>
     <div class="hero-art">
+      <div class="hero-plate" aria-hidden="true"></div>
       <div class="hero-photo frame">{img(h_main["src"], h_main["alt"], h_main["w"], h_main["h"], lazy=False)}</div>
       {sub_photo}
+      <div class="float-card float-rating"><span class="fc-score">{e(s["rating"]["score"])}</span><span class="fc-body"><span class="stars" aria-hidden="true">{stars(s["rating"]["score"])}</span><span class="fc-sub">{e(s["rating"]["count"])} Google reviews</span></span></div>
     </div>
   </div>
 </section>
 
 <section class="proof" aria-label="What customers say">
-  <div class="wrap"><p class="proof-head">From their Google reviews</p><div class="quotes">{proof_items}</div></div>
+  <div class="wrap proof-grid">
+    <div class="proof-score"><p class="big-score">{e(s["rating"]["score"])}</p><p class="stars" aria-hidden="true">{stars(s["rating"]["score"])}</p><p class="proof-head">{e(s["rating"]["count"])} reviews on Google</p></div>
+    <div class="quotes">{proof_items}</div>
+  </div>
 </section>
 
 <section class="section" id="offer">
@@ -153,7 +155,7 @@ def page(s):
     <div>
       <p class="eyebrow">{e(v["eyebrow"])}</p>
       <h2>{e(v["title"])}</h2>
-      <div class="visit-info">
+      <div class="visit-info panel">
         <p><span class="lbl">{e(v.get("address_label", "Address"))}</span>{e(v["address"])}</p>
         {phone_line}{extra_line}
       </div>
@@ -164,7 +166,7 @@ def page(s):
   </div>
 </section>
 
-<section class="band">
+<section class="band"><div class="band-glow" aria-hidden="true"></div>
   <div class="wrap band-row">
     <h2>{e(s["band"]["title"])}</h2>
     <div class="cta-row">{a(e(cta), "btn btn-light")}{a(e(s["band"]["secondary"]), "btn btn-outline-light", tel if s["band"].get("secondary_tel") else None)}</div>

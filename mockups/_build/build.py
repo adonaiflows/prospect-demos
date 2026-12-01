@@ -8,7 +8,7 @@ import html, json, os, shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PORTFOLIO = os.environ.get("PORTFOLIO_URL", "https://portfolio-adonaiflows-9212.vercel.app")
+PORTFOLIO = os.environ.get("PORTFOLIO_URL", "https://portfolio-smoky-two-iui7nu9sed.vercel.app")
 DATA = json.loads((Path(__file__).parent / "sites.json").read_text())
 
 e = html.escape

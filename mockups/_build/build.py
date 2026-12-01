@@ -154,7 +154,7 @@ def page(s):
       <p class="eyebrow">{e(v["eyebrow"])}</p>
       <h2>{e(v["title"])}</h2>
       <div class="visit-info">
-        <p><span class="lbl">Address</span>{e(v["address"])}</p>
+        <p><span class="lbl">{e(v.get("address_label", "Address"))}</span>{e(v["address"])}</p>
         {phone_line}{extra_line}
       </div>
       <table class="hours"><caption>Hours</caption><tbody>{hours}</tbody></table>

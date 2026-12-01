@@ -428,5 +428,165 @@
     },
     "credit": "Photos from Able Strength's current website.",
     "cta_short": "Free day pass"
+  },
+  {
+    "slug": "castle-coffee",
+    "name": "Castle Coffee",
+    "wordmark": "Castle Coffee",
+    "title": "Castle Coffee | Downtown, Nob Hill & Rio Rancho",
+    "description": "Servant minded, coffee inspired, community focused. Order ahead from Castle Coffee in Downtown Albuquerque, Nob Hill and Rio Rancho.",
+    "theme": {
+      "bg": "#F3F2EC",
+      "surface": "#FFFFFF",
+      "ink": "#15201B",
+      "muted": "#56605A",
+      "line": "#E0DED5",
+      "accent": "#2E4A3B",
+      "accent_ink": "#FFFFFF",
+      "fonts": "family=Newsreader:opsz,wght@6..72,500&family=Inter:wght@400;500;600",
+      "display": "'Newsreader', Georgia, serif",
+      "body": "'Inter', system-ui, sans-serif",
+      "display_weight": 500
+    },
+    "nav": [
+      "Menu",
+      "Shop our coffee",
+      "Locations",
+      "Wholesale",
+      "About"
+    ],
+    "cta": "Order ahead",
+    "phone": {
+      "display": "(505) 227-8151",
+      "tel": "+15052278151"
+    },
+    "rating": {
+      "score": "4.9",
+      "count": "203"
+    },
+    "hero": {
+      "eyebrow": "Albuquerque & Rio Rancho · Three neighborhood shops",
+      "h1": "Servant minded. Coffee inspired. Community focused.",
+      "sub": "Seasonal drinks people drive back for, beans to take home, and friendly baristas in Downtown, Nob Hill and Rio Rancho. Order ahead and pick up at the shop nearest you.",
+      "secondary": "Find your shop",
+      "meta": "Mon–Sat from 6 AM · Closed Sunday",
+      "photo": {
+        "src": "img/july-2023-castle-17.webp",
+        "alt": "Barista working the espresso bar at Castle Coffee",
+        "w": 533,
+        "h": 800
+      },
+      "photo2": {
+        "src": "img/castle-september-18-2.webp",
+        "alt": "Espresso machine at Castle Coffee",
+        "w": 533,
+        "h": 800
+      }
+    },
+    "reviews": [
+      {
+        "text": "Fantastic tasting coffee, great prices, great atmosphere, super friendly staff.",
+        "who": "From Google review highlights"
+      },
+      {
+        "text": "This place has officially ruined normal coffee for me.",
+        "who": "Sarah H., Google review"
+      },
+      {
+        "text": "The atmosphere is calm, warm, and welcoming.",
+        "who": "Tom B., Google review"
+      }
+    ],
+    "offers": {
+      "eyebrow": "At Castle",
+      "title": "More than a cup to go.",
+      "lead": "Come for the seasonal drinks, take home the beans, and stay for the meeting.",
+      "cta": "See the full menu",
+      "items": [
+        {
+          "tag": "Coffee bar",
+          "title": "Seasonal drinks",
+          "text": "House-made seasonal lattes, a guest favorite lavender latte, and food from local eateries.",
+          "photo": {
+            "src": "img/castle-september-14.webp",
+            "alt": "Long wood bar against a botanical mural",
+            "w": 533,
+            "h": 800
+          }
+        },
+        {
+          "tag": "Shop",
+          "title": "Beans & subscriptions",
+          "text": "Take home single origins like Ethiopia Natural and Kenya, or get them delivered on subscription.",
+          "photo": {
+            "src": "img/july-2023-castle-13.webp",
+            "alt": "Retail wall with a coffee plant mural",
+            "w": 533,
+            "h": 800
+          }
+        },
+        {
+          "tag": "Gather",
+          "title": "Conference room & events",
+          "text": "Rent the conference room for your team, or ask about coffee for your next event.",
+          "photo": {
+            "src": "img/castle-march-23.webp",
+            "alt": "Lounge with sofas and big windows",
+            "w": 533,
+            "h": 800
+          }
+        }
+      ]
+    },
+    "visit": {
+      "eyebrow": "Locations",
+      "title": "Three shops, one order-ahead button.",
+      "address": "Downtown · Nob Hill · Rio Rancho",
+      "extra": [
+        [
+          "Downtown",
+          "727 Tijeras Ave NW, Albuquerque"
+        ],
+        [
+          "Nob Hill / Base",
+          "1111 Carlisle Blvd SE, Albuquerque"
+        ],
+        [
+          "Rio Rancho / Westside",
+          "1330 Rio Rancho Blvd SE, Rio Rancho"
+        ]
+      ],
+      "hours": [
+        [
+          "Downtown",
+          "Mon–Sat 7 AM – 4 PM"
+        ],
+        [
+          "Nob Hill",
+          "Mon–Sat 6:30 AM – 4 PM"
+        ],
+        [
+          "Rio Rancho",
+          "Mon–Sat 6 AM – 4 PM"
+        ],
+        [
+          "Sunday",
+          "Closed"
+        ]
+      ],
+      "photo": {
+        "src": "img/july-2023-castle-10.webp",
+        "alt": "Window bar with chairs and a fiddle-leaf fig",
+        "w": 533,
+        "h": 800
+      },
+      "address_label": "Neighborhoods"
+    },
+    "band": {
+      "title": "Your usual, ready when you walk in. At all three shops.",
+      "secondary": "Call (505) 227-8151",
+      "secondary_tel": true
+    },
+    "credit": "Photos from Castle Coffee's current website."
   }
 ]

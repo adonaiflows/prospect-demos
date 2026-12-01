@@ -1,0 +1,432 @@
+[
+  {
+    "slug": "raven-blues",
+    "name": "Raven Blues Coffeehouse Cafe",
+    "wordmark": "Raven Blues",
+    "title": "Raven Blues Coffeehouse Cafe | Coffee in Old Town Albuquerque",
+    "description": "Espresso, cortados, seasonal lattes, sandwiches and frozen yogurt inside Amapola Gallery in Old Town Albuquerque. Open daily 11 to 4:30.",
+    "theme": {
+      "bg": "#F6F2EA",
+      "surface": "#FFFDF8",
+      "ink": "#17181C",
+      "muted": "#5B5852",
+      "line": "#E3DCCF",
+      "accent": "#2B3D66",
+      "accent_ink": "#FFFFFF",
+      "fonts": "family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600",
+      "display": "'Fraunces', Georgia, serif",
+      "body": "'Inter', system-ui, sans-serif",
+      "display_weight": 500
+    },
+    "nav": [
+      "Menu",
+      "Order ahead",
+      "Visit",
+      "Our story"
+    ],
+    "cta": "Order ahead",
+    "rating": {
+      "score": "4.5",
+      "count": "64"
+    },
+    "hero": {
+      "eyebrow": "Old Town Albuquerque · Coffeehouse & café",
+      "h1": "Old Town coffee, worth the drive across town.",
+      "sub": "Espresso, cortados and seasonal lattes, plus sandwiches, pastries and frozen yogurt. Find us inside Amapola Gallery on Romero Street, open every day.",
+      "secondary": "See the menu",
+      "meta": "Open daily · 11 AM to 4:30 PM",
+      "photo": {
+        "src": "img/lattepour.webp",
+        "alt": "Barista pouring latte art into a white cup",
+        "w": 1199,
+        "h": 1200
+      },
+      "photo2": {
+        "src": "img/espressocup.webp",
+        "alt": "Top view of a fresh cup of coffee",
+        "w": 1200,
+        "h": 1123
+      }
+    },
+    "reviews": [
+      {
+        "text": "I'm a local who drives across town just to get their cortado with almond milk.",
+        "who": "Google review, local guide"
+      },
+      {
+        "text": "If you are in Old Town, need many choices for different family members, this is your place.",
+        "who": "Raymond B., Google review"
+      },
+      {
+        "text": "Everything I've gotten here has been really good. I enjoy espresso and you can find a nice one here.",
+        "who": "Google review, local guide"
+      }
+    ],
+    "offers": {
+      "eyebrow": "The counter",
+      "title": "Something for everyone in the family.",
+      "lead": "Coffee for the regulars, treats for the kids, and lunch for everyone walking the plaza.",
+      "cta": "See the full menu",
+      "items": [
+        {
+          "tag": "Espresso bar",
+          "title": "Cortados & espresso",
+          "text": "Pulled to order, with almond and other milks. The drink locals cross town for.",
+          "photo": {
+            "src": "img/doubleshot.webp",
+            "alt": "Espresso pouring into two cups",
+            "w": 1200,
+            "h": 805
+          }
+        },
+        {
+          "tag": "Seasonal",
+          "title": "Lattes & mochas",
+          "text": "House mochas plus seasonal coffee specials that change through the year.",
+          "photo": {
+            "src": "img/lattepaper.webp",
+            "alt": "Latte with leaf art beside a sketchbook",
+            "w": 1200,
+            "h": 799
+          }
+        },
+        {
+          "tag": "Kitchen",
+          "title": "Sandwiches, sweets & froyo",
+          "text": "Chicken salad and sandwiches, pastries, ice cream and frozen yogurt.",
+          "photo": {
+            "src": "img/circlemugs.webp",
+            "alt": "A circle of coffee drinks on a wooden table",
+            "w": 1200,
+            "h": 812
+          }
+        }
+      ]
+    },
+    "visit": {
+      "eyebrow": "Visit",
+      "title": "Inside Amapola Gallery, steps from the plaza.",
+      "address": "205 Romero St NW, Suite D, Albuquerque, NM 87104",
+      "extra": [
+        [
+          "Find us",
+          "Inside Amapola Gallery, Old Town"
+        ]
+      ],
+      "hours": [
+        [
+          "Monday – Sunday",
+          "11:00 AM – 4:30 PM"
+        ]
+      ],
+      "photo": {
+        "src": "img/coffeeandplants.webp",
+        "alt": "Latte on a sunny windowsill with plants",
+        "w": 901,
+        "h": 1200
+      }
+    },
+    "band": {
+      "title": "Skip the line on your Old Town visit. Order ahead and pick it up.",
+      "secondary": "Plan your visit"
+    },
+    "credit": "Drink photos are sample photography until we shoot your own."
+  },
+  {
+    "slug": "latte-corazon",
+    "name": "Latte Corazon",
+    "wordmark": "Latte Corazón",
+    "title": "Latte Corazon | Coffee stand in Rio Rancho",
+    "description": "Mexican caramel lattes, London fogs, dairy-free options and desserts from a 5-star coffee stand on Unser Blvd in Rio Rancho.",
+    "theme": {
+      "bg": "#FBF5EF",
+      "surface": "#FFFFFF",
+      "ink": "#2A1916",
+      "muted": "#6A5A55",
+      "line": "#EDE1D6",
+      "accent": "#A8322A",
+      "accent_ink": "#FFFFFF",
+      "fonts": "family=DM+Serif+Display&family=DM+Sans:wght@400;500;600",
+      "display": "'DM Serif Display', Georgia, serif",
+      "body": "'DM Sans', system-ui, sans-serif",
+      "display_weight": 400,
+      "display_track": "-0.01em"
+    },
+    "nav": [
+      "Menu",
+      "Order ahead",
+      "Hours",
+      "About"
+    ],
+    "cta": "Order ahead",
+    "phone": {
+      "display": "(575) 494-4705",
+      "tel": "+15754944705"
+    },
+    "rating": {
+      "score": "5.0",
+      "count": "13"
+    },
+    "hero": {
+      "eyebrow": "Rio Rancho · Coffee stand on Unser Blvd",
+      "h1": "Small stand. Big-hearted coffee.",
+      "sub": "Mexican caramel lattes, London fogs, plenty of dairy-free options and homemade desserts. Order ahead and it's ready when you pull up.",
+      "secondary": "Call (575) 494-4705",
+      "secondary_tel": true,
+      "meta": "Tue–Fri 7 AM–12 PM · Sat 8 AM–1 PM",
+      "photo": {
+        "src": "img/lattecircle.webp",
+        "alt": "Latte with leaf art seen from above",
+        "w": 971,
+        "h": 1200
+      },
+      "photo2": {
+        "src": "img/latte2.webp",
+        "alt": "Latte with fern art",
+        "w": 1200,
+        "h": 1164
+      }
+    },
+    "reviews": [
+      {
+        "text": "Amazing! Great drinks, friendly service. Tried the iced Mexican Caramel Latte. It is super yummy.",
+        "who": "Kristin S., Google review"
+      },
+      {
+        "text": "If you want to save money, support a local business, and get better coffee, don't go to Starbucks. Come here.",
+        "who": "Makalo, Google review"
+      },
+      {
+        "text": "You haven't had a coffee till you've had this coffee.",
+        "who": "Ernest B., Google review"
+      }
+    ],
+    "offers": {
+      "eyebrow": "Favorites",
+      "title": "The drinks people keep coming back for.",
+      "lead": "Made by hand, one cup at a time. Ask about dairy-free milks for any drink.",
+      "cta": "See the full menu",
+      "items": [
+        {
+          "tag": "Most loved",
+          "title": "Mexican Caramel Latte",
+          "text": "Iced or hot, a little sweet and very good.",
+          "photo": {
+            "src": "img/latte3.webp",
+            "alt": "Espresso machine pouring a latte",
+            "w": 1200,
+            "h": 805
+          }
+        },
+        {
+          "tag": "Tea latte",
+          "title": "London Fog",
+          "text": "Earl grey, steamed milk and vanilla for slow mornings.",
+          "photo": {
+            "src": "img/coffeebag.webp",
+            "alt": "Coffee beans spilling from a burlap sack",
+            "w": 1200,
+            "h": 811
+          }
+        },
+        {
+          "tag": "Dairy-free",
+          "title": "Vegan-friendly menu",
+          "text": "Plenty of dairy-free options, plus desserts to go with your drink.",
+          "photo": {
+            "src": "img/coffeebeans.webp",
+            "alt": "Close-up of roasted coffee beans",
+            "w": 1200,
+            "h": 799
+          }
+        }
+      ]
+    },
+    "visit": {
+      "eyebrow": "Find the stand",
+      "title": "312 Unser Blvd NE, Rio Rancho.",
+      "address": "312 Unser Blvd NE, Rio Rancho, NM 87124",
+      "hours": [
+        [
+          "Tuesday – Friday",
+          "7:00 AM – 12:00 PM"
+        ],
+        [
+          "Saturday",
+          "8:00 AM – 1:00 PM"
+        ],
+        [
+          "Sunday – Monday",
+          "Closed"
+        ]
+      ],
+      "photo": {
+        "src": "img/roastmachine.webp",
+        "alt": "Freshly roasted beans being stirred",
+        "w": 1200,
+        "h": 800
+      }
+    },
+    "band": {
+      "title": "Your morning latte, ready when you pull up.",
+      "secondary": "Call the stand",
+      "secondary_tel": true
+    },
+    "credit": "Drink photos are sample photography until we shoot your own."
+  },
+  {
+    "slug": "able-strength",
+    "name": "Able Strength Fitness",
+    "wordmark": "Able Strength",
+    "title": "Able Strength Fitness | Strength, Boxing & HYROX in Rio Rancho",
+    "description": "Coach-led strength and conditioning, adult and youth boxing, HYROX group training and personal training in Rio Rancho. Try a free 1-day pass.",
+    "theme": {
+      "bg": "#0F0F10",
+      "surface": "#18181B",
+      "ink": "#F3F1EC",
+      "muted": "#ABA69E",
+      "line": "#2B2B2F",
+      "accent": "#E4B43A",
+      "accent_ink": "#111111",
+      "fonts": "family=Archivo:wght@500;800&family=Inter:wght@400;500;600",
+      "display": "'Archivo', system-ui, sans-serif",
+      "body": "'Inter', system-ui, sans-serif",
+      "display_weight": 800,
+      "display_case": "uppercase",
+      "display_track": "-0.01em"
+    },
+    "nav": [
+      "Classes",
+      "Schedule",
+      "Memberships",
+      "Coaches"
+    ],
+    "cta": "Claim your free day pass",
+    "phone": {
+      "display": "(505) 349-0023",
+      "tel": "+15053490023"
+    },
+    "rating": {
+      "score": "4.7",
+      "count": "47"
+    },
+    "hero": {
+      "eyebrow": "Rio Rancho · Strength, boxing & HYROX",
+      "h1": "Train with coaches who fight, lift and compete.",
+      "sub": "Strength & conditioning, adult and youth boxing, HYROX group training and one-on-one coaching. Scalable for every level, ages 14 and up. Your first day is on us.",
+      "secondary": "Call (505) 349-0023",
+      "secondary_tel": true,
+      "meta": "Open 7 days · from 5 AM on weekdays",
+      "photo": {
+        "src": "img/main.webp",
+        "alt": "Coach holding pads for a boxer during a training session",
+        "w": 1000,
+        "h": 666
+      }
+    },
+    "reviews": [
+      {
+        "text": "Great place to workout, awesome members and coaches.",
+        "who": "Google review"
+      },
+      {
+        "text": "The environment from the moment you walk in has such a good vibe.",
+        "who": "Google review"
+      },
+      {
+        "text": "A hidden gem in Rio Rancho. Able Strength and Fitness is top tier.",
+        "who": "Jared V., Google review"
+      }
+    ],
+    "offers": {
+      "eyebrow": "Programs",
+      "title": "Four ways to get stronger.",
+      "lead": "Every class is coached and scalable, so beginners and competitors train side by side.",
+      "cta": "See the class schedule",
+      "items": [
+        {
+          "tag": "Group",
+          "title": "Strength & Conditioning",
+          "text": "Functional fitness, circuits, HIIT, Olympic lifting and powerlifting. All levels, ages 14+."
+        },
+        {
+          "tag": "Group",
+          "title": "HYROX Training",
+          "text": "A complete functional program for aerobic capacity, strength, power, agility and coordination."
+        },
+        {
+          "tag": "Adult & youth",
+          "title": "Boxing & Kickboxing",
+          "text": "Cardio, technique-bag and sparring classes, with programs for kids and adults."
+        },
+        {
+          "tag": "1-on-1",
+          "title": "Personal Training",
+          "text": "New to working out or already a pro, a coach builds the plan around your goals."
+        }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Memberships",
+      "title": "Simple, month-to-month.",
+      "lead": "Save more with 3, 6 or 12 months paid in full. Class and equipment-only options available.",
+      "items": [
+        {
+          "name": "Free 1-day pass",
+          "amount": "$0",
+          "note": "Any group class, open gym, a free training assessment and 25% off merch.",
+          "cta": "Claim your pass",
+          "hl": true
+        },
+        {
+          "name": "Class membership",
+          "amount": "From $125/mo",
+          "note": "Access to every class plus all equipment. Month to month.",
+          "cta": "Join classes"
+        },
+        {
+          "name": "Equipment only",
+          "amount": "$45/mo",
+          "note": "Train on your own during open hours. Month to month.",
+          "cta": "Join open gym"
+        }
+      ]
+    },
+    "visit": {
+      "eyebrow": "Visit the gym",
+      "title": "111 Rio Rancho Blvd NE.",
+      "address": "111 Rio Rancho Blvd NE, Suite 105, Rio Rancho, NM 87124",
+      "hours": [
+        [
+          "Monday – Thursday",
+          "5 AM – 12 PM · 3 – 8 PM"
+        ],
+        [
+          "Friday",
+          "5 AM – 12 PM · 3 – 7 PM"
+        ],
+        [
+          "Saturday",
+          "7 AM – 2 PM"
+        ],
+        [
+          "Sunday",
+          "8 AM – 12 PM"
+        ]
+      ],
+      "photo": {
+        "src": "img/tall.webp",
+        "alt": "Boxer in gloves training under gym lights",
+        "w": 600,
+        "h": 900
+      }
+    },
+    "band": {
+      "title": "Your first day is free. Come see the gym.",
+      "secondary": "Call (505) 349-0023",
+      "secondary_tel": true
+    },
+    "credit": "Photos from Able Strength's current website.",
+    "cta_short": "Free day pass"
+  }
+]

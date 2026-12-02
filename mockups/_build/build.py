@@ -187,6 +187,11 @@ def page(s):
 
 
 def main():
+    # The four live mockups are now hand-built, one-off designs (each slug's index.html).
+    # This template is kept only as a fallback; it will not overwrite them unless FORCE=1.
+    if os.environ.get("FORCE") != "1":
+        print("Pages are hand-built now. Set FORCE=1 to regenerate from the old shared template.")
+        return
     for s in DATA:
         out = ROOT / s["slug"]
         out.mkdir(parents=True, exist_ok=True)

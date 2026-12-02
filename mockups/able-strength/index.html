@@ -6,95 +6,313 @@
 <title>Able Strength Fitness | Strength, Boxing &amp; HYROX in Rio Rancho</title>
 <meta name="description" content="Coach-led strength and conditioning, adult and youth boxing, HYROX group training and personal training in Rio Rancho. Try a free 1-day pass.">
 <meta name="robots" content="noindex">
-<meta property="og:title" content="Able Strength Fitness | Strength, Boxing &amp; HYROX in Rio Rancho">
-<meta property="og:description" content="Coach-led strength and conditioning, adult and youth boxing, HYROX group training and personal training in Rio Rancho. Try a free 1-day pass.">
+<meta property="og:title" content="Able Strength Fitness | Rio Rancho">
+<meta property="og:description" content="Strength, boxing and HYROX training in Rio Rancho. Your first day is free.">
 <meta property="og:image" content="img/main.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../_shared/base.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root {
-  --bg: #0F0F10; --surface: #18181B; --ink: #F3F1EC; --muted: #ABA69E;
-  --line: #2B2B2F; --accent: #E4B43A; --accent-ink: #111111;
-  --display: 'Archivo', system-ui, sans-serif; --body: 'Inter', system-ui, sans-serif; --display-weight: 800;
-  --display-case: uppercase; --display-track: -0.01em;
+:root{
+  --bg:#0B0B0B; --bg-2:#121212; --ink:#EDEAE3; --muted:#8E8A83; --line:#2A2A2A; --y:#E8B530; --y-ink:#0B0B0B;
+  --cond:'Archivo', 'Arial Narrow', sans-serif; --mono:'JetBrains Mono', ui-monospace, monospace;
+  --gut:clamp(16px,3vw,40px); --max:1440px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--cond);font-stretch:100%;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.mono{font:500 12px/1.5 var(--mono);letter-spacing:.04em;text-transform:uppercase}
+.dim{color:var(--muted)}
+.y{color:var(--y)}
+.cond{font-family:var(--cond);font-stretch:62%;font-weight:850;text-transform:uppercase;letter-spacing:-.005em}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:24px;min-height:56px;padding:0 22px;background:var(--y);color:var(--y-ink);
+  font:500 13px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap;border:1px solid var(--y)}
+.btn:hover{background:var(--ink);border-color:var(--ink)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{background:var(--ink);color:var(--bg)}
+
+.note{border-bottom:1px solid var(--line);padding:8px var(--gut);text-align:center;color:var(--muted)}
+.note a{color:var(--ink)}
+
+/* header */
+.hdr{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(11,11,11,.92);backdrop-filter:blur(8px);z-index:10}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:24px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo .sq{width:22px;height:22px;background:var(--y)}
+.logo b{font:850 24px/1 var(--cond);font-stretch:62%;text-transform:uppercase;letter-spacing:.01em}
+.hdr nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.hdr nav a{display:block;padding:8px 12px;text-decoration:none;border:1px solid transparent}
+.hdr nav a:hover{border-color:var(--line)}
+.hdr .btn{min-height:44px}
+
+/* hero */
+.hero{border-bottom:1px solid var(--line)}
+.hero-meta{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.hero-meta span{padding:14px var(--gut);border-right:1px solid var(--line)}
+.hero-meta span:last-child{border-right:0}
+.hero h1{font-size:clamp(54px,11.2vw,182px);line-height:.84;margin:0;padding:clamp(28px,4vw,56px) 0 clamp(28px,4vw,48px)}
+.hero h1 .y{display:block}
+.hero-body{display:grid;grid-template-columns:1.45fr 1fr;border-top:1px solid var(--line)}
+.fig{border-right:1px solid var(--line);padding:var(--gut) var(--gut) var(--gut) 0}
+.fig figcaption{display:flex;justify-content:space-between;margin-top:12px}
+.hero-side{padding:var(--gut) 0 var(--gut) var(--gut);display:flex;flex-direction:column;gap:22px}
+.hero-side p.lead{font-size:clamp(18px,1.5vw,21px);line-height:1.45;margin:0}
+.hero-side .btn{width:100%}
+.incl{border:1px solid var(--line);margin-top:auto}
+.incl h2{margin:0;padding:12px 16px;border-bottom:1px solid var(--line);font:500 12px/1.5 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--y)}
+.incl ul{list-style:none;margin:0;padding:0}
+.incl li{display:flex;justify-content:space-between;padding:11px 16px;border-bottom:1px solid var(--line)}
+.incl li:last-child{border-bottom:0}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.stat{padding:clamp(24px,3vw,40px) var(--gut);border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:clamp(56px,7vw,112px);line-height:.85;margin-bottom:12px}
+
+/* sections */
+.sec{border-bottom:1px solid var(--line);padding:clamp(56px,7vw,104px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 1.4fr;gap:var(--gut);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.sec-head h2{font-size:clamp(44px,6.4vw,104px);line-height:.86;margin:10px 0 0}
+.sec-head p{margin:0;color:var(--muted);max-width:52ch;font-size:18px}
+
+.prog{border-top:1px solid var(--ink)}
+.prog a{display:grid;grid-template-columns:80px 1.2fr 1.6fr 160px 40px;gap:24px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .15s,color .15s}
+.prog a:hover{background:var(--y);color:var(--y-ink)}
+.prog a:hover .dim{color:var(--y-ink)}
+.prog h3{font-size:clamp(32px,3.4vw,52px);line-height:.9;margin:0}
+.prog p{margin:0;color:var(--muted)}
+.prog a:hover p{color:var(--y-ink)}
+.prog .arr{font:500 22px/1 var(--mono);text-align:right}
+
+.voices{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.voices figure{margin:0;padding:clamp(22px,3vw,40px);border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:240px}
+.voices figure:last-child{border-right:0}
+.voices blockquote{margin:0;font-size:clamp(22px,2vw,30px);line-height:1.15;font-weight:600}
+
+/* schedule */
+.sched{display:grid;grid-template-columns:1.35fr 1fr;gap:var(--gut);align-items:stretch}
+.tt{border:1px solid var(--line)}
+.tt-scale,.tt-row{display:grid;grid-template-columns:130px 1fr}
+.tt-scale{border-bottom:1px solid var(--line)}
+.tt-scale>span{padding:10px 14px;border-right:1px solid var(--line)}
+.ticks{display:flex;justify-content:space-between;padding:10px 14px}
+.tt{display:flex;flex-direction:column}.tt-row{border-bottom:1px solid var(--line);min-height:72px;flex:1}
+.tt-row:last-child{border-bottom:0}
+.tt-row>span{padding:14px;border-right:1px solid var(--line);display:flex;align-items:center}
+.track{position:relative;margin:0 14px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px calc(100%/15))}
+.bar{position:absolute;top:18px;bottom:18px;background:var(--y);color:var(--y-ink);display:flex;align-items:center;padding:0 10px;overflow:hidden;white-space:nowrap}
+.addr{border:1px solid var(--line);display:grid;grid-template-columns:1fr 1.1fr;align-items:end}
+.addr img{border-right:1px solid var(--line)}
+.addr div{padding:20px;display:grid;gap:14px}
+.addr p{margin:0}
+.addr .big{font-size:30px;line-height:.95}
+
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.plan{padding:clamp(22px,3vw,40px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:18px}
+.plan:last-child{border-right:0}
+.plan b{font-size:clamp(56px,6vw,96px);line-height:.85}
+.plan p{margin:0;color:var(--muted);flex:1}
+.plan.hl{background:var(--y);color:var(--y-ink)}
+.plan.hl p,.plan.hl .dim{color:#3B3220}
+.plan.hl .btn{background:var(--y-ink);color:var(--y);border-color:var(--y-ink)}
+.plans-note{margin-top:16px}
+
+/* final */
+.final{background:var(--y);color:var(--y-ink);padding:clamp(56px,7vw,104px) 0}
+.final h2{font-size:clamp(64px,13vw,220px);line-height:.82;margin:12px 0 clamp(28px,4vw,48px)}
+.final .row{display:flex;flex-wrap:wrap;gap:12px}
+.final .btn{background:var(--y-ink);color:var(--y);border-color:var(--y-ink)}
+.final .btn-ghost{background:transparent;color:var(--y-ink);border-color:var(--y-ink)}
+
+.ftr{padding:32px 0}
+.ftr .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:24px}
+.ftr p{margin:0 0 6px}
+.ftr a{text-decoration:none}.ftr a:hover{text-decoration:underline}
+
+.sticky{display:none}
+@media (max-width:1020px){
+  .hdr nav{display:none}
+  .hero-meta{grid-template-columns:1fr 1fr}
+  .hero-meta span:nth-child(2){border-right:0}
+  .hero-meta span:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .hero-body{grid-template-columns:1fr}
+  .hero-side{order:-1;padding:var(--gut) 0}
+  .fig{border-right:0;border-top:1px solid var(--line);padding:var(--gut) 0}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .sec-head{grid-template-columns:1fr}
+  .prog a{grid-template-columns:48px 1fr 32px;gap:14px}
+  .prog p,.prog .tag{grid-column:2/3}
+  .prog .arr{grid-column:3;grid-row:1}
+  .voices,.plans{grid-template-columns:1fr}
+  .voices figure,.plan{border-right:0;border-bottom:1px solid var(--line)}
+  .voices figure:last-child,.plan:last-child{border-bottom:0}
+  .voices figure{min-height:0}
+  .sched{grid-template-columns:1fr}
+  .ftr .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .hdr .btn{min-height:40px;padding:0 14px;gap:10px}
+  .logo b{font-size:20px}
+  .hero-meta{display:none}
+  .hero h1{font-size:clamp(46px,14vw,64px);padding:22px 0}
+  .hero-side{gap:16px}
+  .incl{display:none}
+  .tt-scale,.tt-row{grid-template-columns:76px 1fr}
+  .ticks span:nth-child(even){display:none}
+  .bar{font-size:10px;padding:0 4px}
+  .addr{grid-template-columns:1fr}
+  .addr img{border-right:0;border-bottom:1px solid var(--line)}
+  .sticky{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:20}
+  .sticky .btn{width:100%;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  body{padding-bottom:80px}
 }
 </style>
 </head>
 <body>
-<div class="ribbon"><div class="wrap">Homepage concept for Able Strength Fitness by Adonai Romero · <a class="" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >See more work →</a></div></div>
-<header class="site-header">
-  <div class="wrap header-row">
-    <a class="brand" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" ><span class="wordmark">Able Strength</span></a>
-    <nav aria-label="Main"><ul class="nav"><li><a class="" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Classes</a></li><li><a class="" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Schedule</a></li><li><a class="" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Memberships</a></li><li><a class="" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Coaches</a></li></ul></nav>
-    <a class="btn btn-primary btn-sm" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Free day pass</a>
+<div class="note mono">Homepage concept for Able Strength Fitness by Adonai Romero · <a href="https://portfolio-smoky-two-iui7nu9sed.vercel.app">See more work</a></div>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app"><span class="sq" aria-hidden="true"></span><b>Able Strength</b></a>
+    <nav aria-label="Main"><ul class="mono">
+      <li><a href="#programs">Classes</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#memberships">Memberships</a></li>
+      <li><a href="https://portfolio-smoky-two-iui7nu9sed.vercel.app">Coaches</a></li>
+    </ul></nav>
+    <a class="btn" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app">Free day pass <span aria-hidden="true">→</span></a>
   </div>
 </header>
+
 <main>
-<section class="hero"><div class="hero-bg" aria-hidden="true"></div>
-  <div class="wrap hero-grid hero-wide">
-    <div class="hero-copy">
-      <p class="eyebrow">Rio Rancho · Strength, boxing &amp; HYROX</p>
-      <h1 class="h1-long">Train with coaches who fight, lift and compete.</h1>
-      <p class="lead">Strength &amp; conditioning, adult and youth boxing, HYROX group training and one-on-one coaching. Scalable for every level, ages 14 and up. Your first day is on us.</p>
-      <div class="cta-row"><a class="btn btn-primary" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Claim your free day pass</a><a class="btn btn-ghost" href="tel:+15053490023" >Call (505) 349-0023</a></div>
-      <p class="meta"><span class="dot" aria-hidden="true"></span>Open 7 days · from 5 AM on weekdays</p>
-    </div>
-    <div class="hero-art">
-      <div class="hero-plate" aria-hidden="true"></div>
-      <div class="hero-photo frame"><img class="" src="img/main.webp" alt="Coach holding pads for a boxer during a training session" width="1000" height="666" fetchpriority="high" decoding="async"></div>
-      
-      <div class="float-card float-rating"><span class="fc-score">4.7</span><span class="fc-body"><span class="stars" aria-hidden="true">★★★★☆</span><span class="fc-sub">47 Google reviews</span></span></div>
-    </div>
-  </div>
-</section>
-
-<section class="proof" aria-label="What customers say">
-  <div class="wrap proof-grid">
-    <div class="proof-score"><p class="big-score">4.7</p><p class="stars" aria-hidden="true">★★★★☆</p><p class="proof-head">47 reviews on Google</p></div>
-    <div class="quotes"><figure class="quote"><blockquote>“Great place to workout, awesome members and coaches.”</blockquote><figcaption>Google review</figcaption></figure><figure class="quote"><blockquote>“The environment from the moment you walk in has such a good vibe.”</blockquote><figcaption>Google review</figcaption></figure><figure class="quote"><blockquote>“A hidden gem in Rio Rancho. Able Strength and Fitness is top tier.”</blockquote><figcaption>Jared V., Google review</figcaption></figure></div>
-  </div>
-</section>
-
-<section class="section" id="offer">
+<section class="hero">
+  <div class="hero-meta mono dim"><span>Rio Rancho, NM</span><span>Strength / Boxing / HYROX</span><span>Ages 14+ · all levels</span><span>Open 7 days</span></div>
   <div class="wrap">
-    <div class="section-head"><p class="eyebrow">Programs</p><h2>Four ways to get stronger.</h2><p class="lead">Every class is coached and scalable, so beginners and competitors train side by side.</p></div>
-    <div class="cards cards-4"><article class="card"><div class="card-body"><span class="num">01</span><span class="tag">Group</span><h3>Strength &amp; Conditioning</h3><p>Functional fitness, circuits, HIIT, Olympic lifting and powerlifting. All levels, ages 14+.</p></div></article><article class="card"><div class="card-body"><span class="num">02</span><span class="tag">Group</span><h3>HYROX Training</h3><p>A complete functional program for aerobic capacity, strength, power, agility and coordination.</p></div></article><article class="card"><div class="card-body"><span class="num">03</span><span class="tag">Adult &amp; youth</span><h3>Boxing &amp; Kickboxing</h3><p>Cardio, technique-bag and sparring classes, with programs for kids and adults.</p></div></article><article class="card"><div class="card-body"><span class="num">04</span><span class="tag">1-on-1</span><h3>Personal Training</h3><p>New to working out or already a pro, a coach builds the plan around your goals.</p></div></article></div>
-    <div class="center"><a class="btn btn-primary" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >See the class schedule</a></div>
+    <h1 class="cond">Train with coaches <span class="y">who fight, lift and compete.</span></h1>
   </div>
-</section>
-<section class="section" id="pricing"><div class="wrap"><div class="section-head"><p class="eyebrow">Memberships</p><h2>Simple, month-to-month.</h2><p class="lead">Save more with 3, 6 or 12 months paid in full. Class and equipment-only options available.</p></div><div class="prices"><div class="price price-hl"><p class="price-name">Free 1-day pass</p><p class="price-amt">$0</p><p class="price-note">Any group class, open gym, a free training assessment and 25% off merch.</p><a class="btn btn-primary" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Claim your pass</a></div><div class="price"><p class="price-name">Class membership</p><p class="price-amt">From $125/mo</p><p class="price-note">Access to every class plus all equipment. Month to month.</p><a class="btn btn-ghost" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Join classes</a></div><div class="price"><p class="price-name">Equipment only</p><p class="price-amt">$45/mo</p><p class="price-note">Train on your own during open hours. Month to month.</p><a class="btn btn-ghost" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Join open gym</a></div></div></div></section>
-<section class="section visit" id="visit">
-  <div class="wrap visit-grid">
-    <div>
-      <p class="eyebrow">Visit the gym</p>
-      <h2>111 Rio Rancho Blvd NE.</h2>
-      <div class="visit-info panel">
-        <p><span class="lbl">Address</span>111 Rio Rancho Blvd NE, Suite 105, Rio Rancho, NM 87124</p>
-        <p><span class="lbl">Phone</span><a href="tel:+15053490023">(505) 349-0023</a></p>
+  <div class="wrap hero-body">
+    <figure class="fig" style="margin:0">
+      <img src="img/main.webp" alt="Coach holding pads for a boxer during a training session" width="1000" height="666" fetchpriority="high">
+      <figcaption class="mono dim"><span>Fig. 01 · Pad work</span><span>Able Strength, Rio Rancho</span></figcaption>
+    </figure>
+    <div class="hero-side">
+      <p class="lead">Strength &amp; conditioning, adult and youth boxing, HYROX group training and one-on-one coaching. Scalable for every level. <span class="y">Your first day is on us.</span></p>
+      <a class="btn" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app">Claim your free day pass <span aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="tel:+15053490023">Call (505) 349-0023 <span aria-hidden="true">↗</span></a>
+      <div class="incl">
+        <h2>Day pass includes</h2>
+        <ul class="mono">
+          <li><span>Any group class</span><span class="y">01</span></li>
+          <li><span>Open gym</span><span class="y">02</span></li>
+          <li><span>Free training assessment</span><span class="y">03</span></li>
+          <li><span>25% off merch</span><span class="y">04</span></li>
+        </ul>
       </div>
-      <table class="hours"><caption>Hours</caption><tbody><tr><th>Monday – Thursday</th><td>5 AM – 12 PM · 3 – 8 PM</td></tr><tr><th>Friday</th><td>5 AM – 12 PM · 3 – 7 PM</td></tr><tr><th>Saturday</th><td>7 AM – 2 PM</td></tr><tr><th>Sunday</th><td>8 AM – 12 PM</td></tr></tbody></table>
-      <div class="cta-row"><a class="btn btn-primary" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Get directions</a><a class="btn btn-ghost" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Claim your free day pass</a></div>
     </div>
-    <div class="visit-photo frame"><img class="" src="img/tall.webp" alt="Boxer in gloves training under gym lights" width="600" height="900" loading="lazy" decoding="async"></div>
   </div>
 </section>
 
-<section class="band"><div class="band-glow" aria-hidden="true"></div>
-  <div class="wrap band-row">
-    <h2>Your first day is free. Come see the gym.</h2>
-    <div class="cta-row"><a class="btn btn-light" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Claim your free day pass</a><a class="btn btn-outline-light" href="tel:+15053490023" >Call (505) 349-0023</a></div>
+<section class="stats" aria-label="At a glance">
+  <div class="stat"><b class="cond y">4.7</b><span class="mono dim">Google rating</span></div>
+  <div class="stat"><b class="cond">47</b><span class="mono dim">Google reviews</span></div>
+  <div class="stat"><b class="cond">14+</b><span class="mono dim">Ages welcome</span></div>
+  <div class="stat"><b class="cond">5 AM</b><span class="mono dim">Weekday open</span></div>
+</section>
+
+<section class="sec" id="programs">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="mono y">[ Programs ]</p><h2 class="cond">Four ways to get stronger.</h2></div>
+      <p>Every class is coached and scalable, so beginners and competitors train side by side.</p>
+    </div>
+    <div class="prog">
+      <a href="https://portfolio-smoky-two-iui7nu9sed.vercel.app"><span class="mono dim">01</span><h3 class="cond">Strength &amp; Conditioning</h3><p>Functional fitness, circuits, HIIT, Olympic lifting and powerlifting. All levels, ages 14+.</p><span class="mono dim tag">Group</span><span class="arr" aria-hidden="true">→</span></a>
+      <a href="https://portfolio-smoky-two-iui7nu9sed.vercel.app"><span class="mono dim">02</span><h3 class="cond">HYROX Training</h3><p>A complete functional program for aerobic capacity, strength, power, agility and coordination.</p><span class="mono dim tag">Group</span><span class="arr" aria-hidden="true">→</span></a>
+      <a href="https://portfolio-smoky-two-iui7nu9sed.vercel.app"><span class="mono dim">03</span><h3 class="cond">Boxing &amp; Kickboxing</h3><p>Cardio, technique-bag and sparring classes, with programs for kids and adults.</p><span class="mono dim tag">Adult &amp; youth</span><span class="arr" aria-hidden="true">→</span></a>
+      <a href="https://portfolio-smoky-two-iui7nu9sed.vercel.app"><span class="mono dim">04</span><h3 class="cond">Personal Training</h3><p>New to working out or already a pro, a coach builds the plan around your goals.</p><span class="mono dim tag">1-on-1</span><span class="arr" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-label="Member reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="mono y">[ Members ]</p><h2 class="cond">Top tier, by their words.</h2></div>
+      <p>4.7 stars from 47 Google reviews.</p>
+    </div>
+    <div class="voices">
+      <figure><blockquote>“A hidden gem in Rio Rancho. Able Strength and Fitness is top tier.”</blockquote><figcaption class="mono dim">Jared V. · Google review</figcaption></figure>
+      <figure><blockquote>“The environment from the moment you walk in has such a good vibe.”</blockquote><figcaption class="mono dim">Google review</figcaption></figure>
+      <figure><blockquote>“Great place to workout, awesome members and coaches.”</blockquote><figcaption class="mono dim">Google review</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="schedule">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="mono y">[ Open hours ]</p><h2 class="cond">Before work. After work. Weekends.</h2></div>
+      <p>Classes run inside these hours. The full class schedule lives online, no more downloads.</p>
+    </div>
+    <div class="sched">
+      <div class="tt" role="table" aria-label="Gym hours">
+        <div class="tt-scale mono dim" role="row"><span role="columnheader">Day</span><div class="ticks" aria-hidden="true"><span>5a</span><span>7a</span><span>9a</span><span>11a</span><span>1p</span><span>3p</span><span>5p</span><span>8p</span></div></div>
+        <div class="tt-row" role="row"><span class="mono" role="rowheader">Mon–Thu</span><div class="track" role="cell"><span class="bar mono" style="left:0;width:46.67%">5a–12p</span><span class="bar mono" style="left:66.67%;width:33.33%">3–8p</span></div></div>
+        <div class="tt-row" role="row"><span class="mono" role="rowheader">Fri</span><div class="track" role="cell"><span class="bar mono" style="left:0;width:46.67%">5a–12p</span><span class="bar mono" style="left:66.67%;width:26.67%">3–7p</span></div></div>
+        <div class="tt-row" role="row"><span class="mono" role="rowheader">Sat</span><div class="track" role="cell"><span class="bar mono" style="left:13.33%;width:46.67%">7a–2p</span></div></div>
+        <div class="tt-row" role="row"><span class="mono" role="rowheader">Sun</span><div class="track" role="cell"><span class="bar mono" style="left:20%;width:26.67%">8a–12p</span></div></div>
+      </div>
+      <div class="addr">
+        <img src="img/tall.webp" alt="Boxer in gloves training under gym lights" width="600" height="900" loading="lazy">
+        <div>
+          <p class="mono y">Find the gym</p>
+          <p class="cond big">111 Rio Rancho Blvd NE, Suite 105</p>
+          <p class="dim">Rio Rancho, NM 87124</p>
+          <a class="btn btn-ghost" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app">Get directions <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="memberships">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="mono y">[ Memberships ]</p><h2 class="cond">Simple, month to month.</h2></div>
+      <p>Save more with 3, 6 or 12 months paid in full.</p>
+    </div>
+    <div class="plans">
+      <div class="plan hl"><span class="mono">Start here</span><b class="cond">$0</b><h3 class="mono" style="margin:0">Free 1-day pass</h3><p>Any group class, open gym, a free training assessment and 25% off merch.</p><a class="btn" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app">Claim your pass <span aria-hidden="true">→</span></a></div>
+      <div class="plan"><span class="mono dim">Most members</span><b class="cond">$125<span class="mono dim">/mo+</span></b><h3 class="mono" style="margin:0">Class membership</h3><p>Every class plus all equipment. Month to month.</p><a class="btn btn-ghost" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app">Join classes <span aria-hidden="true">→</span></a></div>
+      <div class="plan"><span class="mono dim">Train solo</span><b class="cond">$45<span class="mono dim">/mo</span></b><h3 class="mono" style="margin:0">Equipment only</h3><p>Train on your own during open hours. Month to month.</p><a class="btn btn-ghost" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app">Join open gym <span aria-hidden="true">→</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <p class="mono">[ Your first day ]</p>
+    <h2 class="cond">Is free. Come see the gym.</h2>
+    <div class="row"><a class="btn" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app">Claim your free day pass <span aria-hidden="true">→</span></a><a class="btn btn-ghost" href="tel:+15053490023">Call (505) 349-0023 <span aria-hidden="true">↗</span></a></div>
   </div>
 </section>
 </main>
-<footer class="site-footer">
-  <div class="wrap footer-row">
-    <div><p class="wordmark">Able Strength</p><p>111 Rio Rancho Blvd NE, Suite 105, Rio Rancho, NM 87124</p><p><a href="tel:+15053490023">(505) 349-0023</a></p></div>
-    <ul class="footer-links"><li><a class="" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Classes</a></li><li><a class="" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Schedule</a></li><li><a class="" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Memberships</a></li><li><a class="" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Coaches</a></li></ul>
-    <div class="footer-note"><p>Concept homepage designed by <a class="" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Adonai Romero</a>.</p><p class="credit">Photos from Able Strength&#x27;s current website.</p></div>
+
+<footer class="ftr mono">
+  <div class="wrap">
+    <div><p>Able Strength Fitness</p><p class="dim">111 Rio Rancho Blvd NE, Suite 105<br>Rio Rancho, NM 87124</p></div>
+    <div><p><a href="tel:+15053490023">(505) 349-0023</a></p><p class="dim">Open 7 days</p></div>
+    <div><p><a href="#programs">Classes</a></p><p><a href="#schedule">Schedule</a></p><p><a href="#memberships">Memberships</a></p></div>
+    <div><p class="dim">Concept by <a href="https://portfolio-smoky-two-iui7nu9sed.vercel.app">Adonai Romero</a></p><p class="dim">Photos from Able Strength's current website.</p></div>
   </div>
 </footer>
-<div class="sticky-cta"><a class="btn btn-primary" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app" >Claim your free day pass</a></div>
+<div class="sticky"><a class="btn" href="https://portfolio-smoky-two-iui7nu9sed.vercel.app">Claim your free day pass <span aria-hidden="true">→</span></a></div>
 </body>
 </html>

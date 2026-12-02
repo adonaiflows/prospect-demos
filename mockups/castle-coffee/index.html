@@ -140,6 +140,59 @@ a{color:inherit}
   body{padding-bottom:76px}
 }
 </style>
+<style>
+/* ---- premium depth layer ---- */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.06;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero{position:relative;background:radial-gradient(1200px 520px at 78% 18%,rgba(199,160,98,.18),transparent 60%),radial-gradient(900px 600px at 10% 90%,rgba(44,69,55,.10),transparent 60%)}
+.btn{box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 10px 24px -12px rgba(44,69,55,.7)}
+.btn-line{box-shadow:none}
+.stage{position:relative;perspective:1800px;margin-top:clamp(48px,7vw,96px);padding:clamp(20px,3vw,40px) 0 clamp(40px,5vw,72px)}
+.stage::before{content:"";position:absolute;left:8%;right:8%;top:10%;bottom:0;background:radial-gradient(closest-side,rgba(44,69,55,.22),transparent);filter:blur(40px);z-index:0}
+.triptych{position:relative;z-index:1;margin-top:0;grid-template-columns:1fr 1.18fr 1fr;align-items:center;gap:0;transform-style:preserve-3d}
+.triptych figure{position:relative}
+.triptych img{border-radius:4px;box-shadow:0 2px 4px rgba(27,38,32,.08),0 30px 60px -20px rgba(27,38,32,.45),0 60px 120px -40px rgba(27,38,32,.35)}
+.triptych figure:nth-child(1){transform:rotateY(14deg) translateZ(-90px) translateX(40px);z-index:1}
+.triptych figure:nth-child(3){transform:rotateY(-14deg) translateZ(-90px) translateX(-40px);z-index:1}
+.triptych figure:nth-child(2){z-index:2;transform:translateZ(40px)}
+.triptych figure:nth-child(2) img{outline:10px solid #FBFAF6}
+.glass{position:absolute;z-index:3;display:flex;align-items:center;gap:16px;padding:16px 22px 16px 18px;border-radius:18px;
+  background:rgba(251,250,246,.62);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);
+  border:1px solid rgba(255,255,255,.7);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 24px 48px -18px rgba(27,38,32,.45)}
+.glass b{font:600 44px/1 var(--serif)}
+.glass .st{color:#B08A47;letter-spacing:.16em;font-size:13px}
+.glass small{display:block;font:500 12px/1.4 var(--sans);color:var(--muted)}
+.g1{left:clamp(0px,24%,340px);bottom:clamp(8px,3vw,44px)}
+.g2{right:clamp(0px,22%,320px);top:clamp(4px,2vw,24px);flex-direction:column;align-items:flex-start;gap:4px;padding:14px 18px}
+.g2 .label{color:var(--green)}
+.g2 strong{font:500 22px/1.1 var(--serif)}
+.statement{position:relative;background:radial-gradient(700px 300px at 50% 40%,rgba(199,160,98,.16),transparent 70%)}
+.col figure{position:relative}
+.col img{box-shadow:0 24px 48px -24px rgba(27,38,32,.55);border-radius:3px;transition:transform .4s}
+.col:nth-child(2){transform:translateY(clamp(0px,4vw,56px))}
+.loc{background:linear-gradient(180deg,var(--paper-2),#E3DED1)}
+.loc-list{border-top:0;display:grid;gap:14px}
+.loc-row{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);border-radius:14px;padding:26px 30px;box-shadow:0 1px 0 #fff inset,0 18px 40px -26px rgba(27,38,32,.45)}
+.qs figure{background:#FBFAF6;border:0;border-radius:16px;padding:32px;box-shadow:0 24px 50px -30px rgba(27,38,32,.4)}
+.close{position:relative;overflow:hidden;background:radial-gradient(900px 420px at 50% 0%,#3F6650,transparent 70%),linear-gradient(180deg,#2C4537,#1B2B22)}
+.close::after{content:"";position:absolute;inset:auto -10% -60% -10%;height:120%;background:radial-gradient(closest-side,rgba(199,160,98,.22),transparent);pointer-events:none}
+.close .wrap{position:relative;z-index:1}
+.close .btn{box-shadow:0 14px 40px -12px rgba(0,0,0,.6)}
+.giant{background:linear-gradient(180deg,var(--ink) 30%,rgba(27,38,32,.35));-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (max-width:720px){
+  .triptych{grid-template-columns:1fr 1.3fr 1fr}
+  .triptych figure:last-child{display:block}
+  .triptych figure:nth-child(1){transform:rotateY(16deg) translateX(18px) scale(.92)}
+  .triptych figure:nth-child(3){transform:rotateY(-16deg) translateX(-18px) scale(.92)}
+  .triptych figure:nth-child(2) img{outline-width:5px}
+  .triptych figcaption{display:none}
+  .g2{display:none}
+  .g1{left:50%;transform:translateX(-50%);bottom:-6px;padding:12px 16px;white-space:nowrap}
+  .glass b{font-size:34px}
+  .col:nth-child(2){transform:none}
+  .loc-row{padding:22px}
+}
+</style>
 </head>
 <body>
 <div class="note">Homepage concept for Castle Coffee by Adonai Romero · <a href="https://portfolio-smoky-two-iui7nu9sed.vercel.app">See more work</a></div>
@@ -175,10 +228,13 @@ a{color:inherit}
       <div class="hours-line"><span class="label">Mon–Sat from 6 AM</span><span class="label">4.9 ★ · 203 Google reviews</span></div>
     </div>
   </div>
-  <div class="wrap triptych">
+  <div class="wrap stage"><div class="triptych">
     <figure><img src="img/july-2023-castle-17.webp" alt="Barista working the espresso bar at Castle Coffee" width="533" height="800" fetchpriority="high"><figcaption><span class="label">The bar</span><span class="label">I</span></figcaption></figure>
     <figure><img src="img/castle-september-18-2.webp" alt="Espresso machine at Castle Coffee" width="533" height="800" fetchpriority="high"><figcaption><span class="label">Pulled to order</span><span class="label">II</span></figcaption></figure>
     <figure><img src="img/july-2023-castle-10.webp" alt="Window bar with chairs and a fiddle-leaf fig" width="533" height="800" loading="lazy"><figcaption><span class="label">Stay a while</span><span class="label">III</span></figcaption></figure>
+  </div>
+  <div class="glass g1"><b>4.9</b><span><span class="st" aria-hidden="true">★★★★★</span><small>203 Google reviews</small></span></div>
+  <div class="glass g2"><span class="label">Order ahead</span><strong>Ready at 3 shops</strong></div>
   </div>
 </section>
 

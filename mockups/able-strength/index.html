@@ -174,6 +174,59 @@ a{color:inherit}
   body{padding-bottom:80px}
 }
 </style>
+<style>
+/* ---- premium depth layer ---- */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.07;mix-blend-mode:screen;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 520px at 85% 0%,rgba(232,181,48,.20),transparent 60%),
+  radial-gradient(700px 500px at 0% 100%,rgba(232,181,48,.08),transparent 60%),
+  linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/100% 64px,
+  linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/64px 100%}
+.hero h1{text-shadow:0 20px 60px rgba(0,0,0,.6)}
+.hero h1 .y{background:linear-gradient(180deg,#FFE27F,#F2BE36 70%,#D9A11F);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 14px 34px -12px rgba(232,181,48,.55)}
+.btn-ghost{box-shadow:none;background:rgba(255,255,255,.03);backdrop-filter:blur(8px)}
+.fig{perspective:1600px;position:relative}
+.fig .tilt{position:relative;transform:rotateY(9deg) rotateX(2deg);transform-origin:left center}
+.fig .tilt::before{content:"";position:absolute;inset:8% -4% -6% 6%;background:radial-gradient(closest-side,rgba(232,181,48,.38),transparent);filter:blur(36px);z-index:-1}
+.fig img{border-radius:6px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 40px 80px -30px rgba(0,0,0,.9),0 80px 140px -60px rgba(0,0,0,.8)}
+.chip{position:absolute;z-index:2;display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:14px;
+  background:rgba(18,18,18,.55);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);
+  border:1px solid rgba(255,255,255,.12);box-shadow:0 1px 0 rgba(255,255,255,.12) inset,0 24px 50px -20px rgba(0,0,0,.9)}
+.chip b{font:850 44px/1 var(--cond);font-stretch:62%;color:var(--y)}
+.chip small{display:block;color:var(--muted);font:500 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.04em}
+.chip .st{color:var(--y);letter-spacing:.12em;font-size:12px}
+.chip.c1{right:-18px;bottom:64px}
+.chip.c2{left:18px;top:calc(var(--gut) + 18px);padding:10px 14px}
+.chip.c2 .dotlive{width:8px;height:8px;border-radius:50%;background:#59D37A;box-shadow:0 0 0 4px rgba(89,211,122,.18)}
+.incl{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border-radius:10px;overflow:hidden}
+.stats{background:linear-gradient(180deg,#0F0F0F,#0B0B0B)}
+.stat b.y{text-shadow:0 0 40px rgba(232,181,48,.35)}
+.prog a{border-radius:0}
+.prog a:hover{box-shadow:0 20px 50px -20px rgba(232,181,48,.5)}
+.voices{border:0;gap:14px}
+.voices figure{border:1px solid var(--line)!important;border-radius:14px;background:linear-gradient(180deg,#161616,#0F0F0F);box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.tt,.addr{border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#131313,#0D0D0D);box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.bar{border-radius:4px;background:linear-gradient(180deg,#FFD058,#E2AA22);box-shadow:0 6px 18px -6px rgba(232,181,48,.6)}
+.plans{border:0;gap:14px;align-items:stretch}
+.plan{border:1px solid var(--line)!important;border-radius:16px;background:linear-gradient(180deg,#151515,#0E0E0E)}
+.plan.hl{background:radial-gradient(500px 300px at 30% 0%,#FFE08A,transparent 70%),linear-gradient(180deg,#F2C143,#D9A21F);border-color:transparent!important;
+  box-shadow:0 40px 90px -30px rgba(232,181,48,.55);transform:translateY(-14px)}
+.final{position:relative;overflow:hidden;background:radial-gradient(900px 500px at 80% 10%,#FFE08A,transparent 60%),linear-gradient(160deg,#F0BE3E,#D59D1C)}
+.final h2{text-shadow:0 2px 0 rgba(255,255,255,.25)}
+.final .btn{box-shadow:0 18px 40px -14px rgba(0,0,0,.6)}
+@media (max-width:1020px){
+  .fig .tilt{transform:none}
+  .chip.c1{right:12px;bottom:56px}
+  .plan.hl{transform:none}
+}
+@media (max-width:640px){
+  .chip.c1{padding:10px 14px}.chip b{font-size:34px}
+  .chip.c2{display:none}
+  .voices,.plans{gap:10px}
+}
+</style>
 </head>
 <body>
 <div class="note mono">Homepage concept for Able Strength Fitness by Adonai Romero · <a href="https://portfolio-smoky-two-iui7nu9sed.vercel.app">See more work</a></div>
@@ -199,7 +252,10 @@ a{color:inherit}
   </div>
   <div class="wrap hero-body">
     <figure class="fig" style="margin:0">
-      <img src="img/main.webp" alt="Coach holding pads for a boxer during a training session" width="1000" height="666" fetchpriority="high">
+      <div class="tilt"><img src="img/main.webp" alt="Coach holding pads for a boxer during a training session" width="1000" height="666" fetchpriority="high">
+        <div class="chip c1"><b>4.7</b><span><span class="st" aria-hidden="true">★★★★★</span><small>47 Google reviews</small></span></div>
+        <div class="chip c2 mono"><span class="dotlive" aria-hidden="true"></span>Coach-led · every class</div>
+      </div>
       <figcaption class="mono dim"><span>Fig. 01 · Pad work</span><span>Able Strength, Rio Rancho</span></figcaption>
     </figure>
     <div class="hero-side">

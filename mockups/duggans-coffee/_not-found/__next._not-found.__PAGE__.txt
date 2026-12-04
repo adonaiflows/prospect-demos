@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:"/duggans-coffee/_next/static/chunks/0xfoo-mrrmn3u.js"
+3:"/duggans-coffee/_next/static/chunks/17nthjo8-vaqc.js"
+4:I[12902,["$2","$3"],"CartProvider"]
+5:I[70119,["$2","$3"],"default"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:I[22016,["$2","$3"],""]
+13:"ViewportBoundary"
+14:I[97367,["$2","$3"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2","$3"],"$15"]
+17:"$Sreact.suspense"
+:HL["/duggans-coffee/_next/static/chunks/2016kdl9qrn_7.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:2:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],"$Lf","$L10"]}]}]],null,"$L11"]}],"p":"$@12","v":null,"s":"$a"}}]]
+b:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/duggans-coffee/_next/static/chunks/2016kdl9qrn_7.css","precedence":"next"}],["$","script","script-0",{"src":"/duggans-coffee/_next/static/chunks/0xfoo-mrrmn3u.js","async":true}],["$","script","script-1",{"src":"/duggans-coffee/_next/static/chunks/17nthjo8-vaqc.js","async":true}]],["$","html",null,{"lang":"en","className":"dCN13q_variable -KQRRa_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","a",null,{"href":"#main","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-amber focus:px-4 focus:py-2 focus:text-black","children":"Skip to content"}],["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"className":"border-t border-[var(--line)] px-5 pb-10 pt-16 md:px-8","children":[["$","div",null,{"className":"mx-auto grid max-w-7xl gap-10 md:grid-cols-4","children":[["$","div",null,{"className":"md:col-span-2","children":[["$","p",null,{"className":"display text-5xl","children":"Duggan's"}],["$","p",null,{"className":"mt-4 max-w-sm text-sm text-muted","children":"Veteran-owned coffee and breakfast on Lead Ave, near UNM."}]]}],["$","div",null,{"className":"text-sm","children":[["$","p",null,{"className":"caps text-[11px] text-amber","children":"Visit"}],["$","p",null,{"className":"mt-3","children":"2227 Lead Ave SE, Albuquerque, NM 87106"}],["$","a",null,{"href":"tel:+15055258190","className":"mt-1 block hover:text-amber","children":"(505) 525-8190"}],[["$","p","Monday",{"className":"mt-1 text-muted","children":["Monday",": ","7:30 am – 3 pm"]}],["$","p","Tuesday – Friday",{"className":"mt-1 text-muted","children":["Tuesday – Friday",": ","7:30 am – 5 pm"]}],["$","p","Saturday & Sunday",{"className":"mt-1 text-muted","children":["Saturday & Sunday",": ","7:30 am – 2 pm"]}]]]}],["$","div",null,{"className":"text-sm","children":[["$","p",null,{"className":"caps text-[11px] text-amber","children":"Pages"}],["$","div",null,{"className":"mt-3 flex flex-col gap-1","children":[["$","$L8",null,{"href":"/order","className":"hover:text-amber","children":"Order ahead"}],["$","$L8",null,{"href":"/#story","className":"hover:text-amber","children":"Our story"}],["$","$L8",null,{"href":"/#visit","className":"hover:text-amber","children":"Hours & directions"}]]}]]}]]}],["$","p",null,{"className":"mx-auto mt-14 max-w-7xl border-t border-[var(--line)] pt-6 text-center text-xs text-muted","children":"Concept demo prepared for Duggan's Coffee. Not the official website. Menu items and prices are samples, and photos are stock placeholders."}]]}]]}]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#16100c"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Duggan's Coffee | Coffee & breakfast on Lead Ave, Albuquerque"}],["$","meta","1",{"name":"description","content":"Veteran-owned coffee and breakfast near UNM at 2227 Lead Ave SE. Order ahead for pickup, see hours and get directions."}],"$L18","$L19","$L1a"]}]}],null]}],"$L1b"]}],"p":"$@1c","v":null,"s":"$a"}},"a":"$@1d","u":"$@1e","b":"TsVaekfZHVFLUCUyGCuzO"}
+1f:I[97367,["$2","$3"],"OutletBoundary"]
+21:I[27201,["$2","$3"],"IconMark"]
+f:["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:2:props:notFound:0:1:props:children:props:children:1:props:style","children":404}]
+10:["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:2:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:2:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]
+11:["$","$L1f",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+18:["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]
+19:["$","link","3",{"rel":"icon","href":"/duggans-coffee/icon.svg?icon.1pyxr6p6477iw.svg","sizes":"any","type":"image/svg+xml"}]
+1a:["$","$L21","4",{}]
+1b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+a:300
+20:null
+1e:true
+a:C
+1d:0
+c:"$undefined"
+9:"$undefined"
+1c:"$undefined"
+12:"$undefined"

@@ -1,0 +1,6 @@
+:HL["/daily-rituals/_next/static/chunks/2qwfb10owzupk.css","style"]
+:HL["/daily-rituals/_next/static/media/613b43009fa7c7ae-s.p.2zanptnlo2hyo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/daily-rituals/_next/static/media/78eb2d37ccba2007-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"shop","h":96,"c":"$Q2"}]]
+0:{"b":"ecg-EWialhC3t3RmzUGUm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
